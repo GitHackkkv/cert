@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Сертификаты iPhone</title>
+<style>
+/* Общие стили */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #111;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+/* Верхний блок */
+header {
+    text-align: center;
+    padding: 30px 20px;
+    background-color: #111;
+    border-bottom: 2px solid #ff0000;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+}
+
+.header-content {
+    display: inline-block;
+    animation: rgb-text 6s linear infinite;
+}
+
+.logo {
+    font-size: 2.2em;
+    display: block;
+    margin-bottom: 10px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 1.8em;
+    color: #ff4444;
+    text-transform: uppercase;
+}
+
+.subtitle {
+    margin: 5px 0 0;
+    font-size: 1em;
+    color: #ff9999;
+}
+
+/* Анимация RGB текста */
+@keyframes rgb-text {
+    0% { color: #ff0000; }
+    25% { color: #ff00ff; }
+    50% { color: #00ffff; }
+    75% { color: #00ff00; }
+    100% { color: #ff0000; }
+}
+
+/* Контейнер */
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+/* Анимация RGB подсветки карточек */
+@keyframes rgb-glow {
+    0% { box-shadow: 0 0 15px #ff0000; border-color: #ff0000; }
+    25% { box-shadow: 0 0 15px #ff00ff; border-color: #ff00ff; }
+    50% { box-shadow: 0 0 15px #00ffff; border-color: #00ffff; }
+    75% { box-shadow: 0 0 15px #00ff00; border-color: #00ff00; }
+    100% { box-shadow: 0 0 15px #ff0000; border-color: #ff0000; }
+}
+
+/* Карточки сертификатов */
+.card {
+    background-color: #1c1c1c;
+    border: 2px solid #ff0000;
+    border-radius: 12px;
+    padding: 25px 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    animation: rgb-glow 5s linear infinite;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 25px rgba(255,255,255,0.6);
+}
+
+.card h3 {
+    margin-top: 0;
+    color: #ff4444;
+    font-size: 1.4em;
+    text-transform: uppercase;
+}
+
+.price {
+    font-size: 1.8em;
+    font-weight: bold;
+    margin: 15px 0;
+    color: #ff0000;
+    text-shadow: 0 0 8px #ff0000;
+}
+
+.details {
+    line-height: 1.6;
+    font-size: 0.95em;
+}
+
+/* Кнопка покупки */
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px;
+    font-size: 1em;
+    color: #fff;
+    background: #ff0000;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.3s;
+    animation: rgb-glow 5s linear infinite;
+}
+
+.btn:hover {
+    background: #ff4444;
+    box-shadow: 0 0 20px #ff4444;
+}
+
+/* Важная информация */
+.important {
+    grid-column: 1/-1;
+    background-color: #330000;
+    color: #ff9999;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 1em;
+    line-height: 1.5;
+    box-shadow: 0 4px 12px rgba(255,0,0,0.3);
+    animation: rgb-glow 6s linear infinite;
+}
+
+/* Подвал */
+footer {
+    background-color: #111;
+    color: #ff0000;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9em;
+    border-top: 2px solid #ff0000;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+    <div class="header-content">
+        <span class="logo">📱</span>
+        <h1>Сертификаты iPhone</h1>
+        <p class="subtitle">Покупка и мгновенная регистрация на ваше устройство</p>
+    </div>
+</header>
+
+<div class="container">
+    <div class="card">
+        <h3>Обычный сертификат</h3>
+        <div class="price">300₽</div>
+        <div class="details">
+            ⏳ Регистрация в течение 3 дней на ваше устройство после покупки.<br>
+            ⚠️ Может слететь в любое время.<br>
+            ❌ Гарантии нет.
+        </div>
+        <a href="https://t.me/evxou" target="_blank" class="btn">Купить</a>
+    </div>
+
+    <div class="card">
+        <h3>Сертификат с гарантией (3 месяца)</h3>
+        <div class="price">450₽</div>
+        <div class="details">
+            🛡 Если слетит в течение гарантийного периода — выдадим новый.
+        </div>
+        <a href="https://t.me/evxou" target="_blank" class="btn">Купить</a>
+    </div>
+
+    <div class="card">
+        <h3>Моментальный сертификат</h3>
+        <div class="price">550₽</div>
+        <div class="details">
+            ⚡️ Регистрируется и выдаётся сразу после покупки.<br>
+            ❌ Гарантий нет.
+        </div>
+        <a href="https://t.me/evxou" target="_blank" class="btn">Купить</a>
+    </div>
+
+    <div class="card">
+        <h3>Моментальный сертификат с гарантией (3 месяца)</h3>
+        <div class="price">800₽</div>
+        <div class="details">
+            ⚡️ Выдаётся сразу.<br>
+            🛡 В течение гарантийного срока меняем в случае слёта.
+        </div>
+        <a href="https://t.me/evxou" target="_blank" class="btn">Купить</a>
+    </div>
+
+    <div class="card">
+        <h3>VIP моментальный сертификат</h3>
+        <div class="price">1300₽</div>
+        <div class="details">
+            ⚡️ Срок изготовления — всего 10 минут.<br>
+            🛡 Гарантия 1 год.
+        </div>
+        <a href="https://t.me/evxou" target="_blank" class="btn">Купить</a>
+    </div>
+
+    <div class="important">
+        ℹ️ Важно: Если сертификат идёт без гарантии — это не значит, что он ненадёжный. Все сертификаты по своей сути одинаковые, отличие только в гарантии и сроках выдачи.
+    </div>
+</div>
+
+<footer>
+    © 2025 Сертификаты iPhone. Все права защищены.
+</footer>
+
+</body>
+</html>
